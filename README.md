@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Kunal Tripathi</h1>
 <h3 align="center">Backend developer focused on Java and distributed systems</h3>
-<img src="https://i.postimg.cc/gjgygVJW/header.png" alt="Header Image">
+<img src="./image_202624_215030.png" alt="Header Image">
 
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kunaltripathi7&label=Profile%20views&color=0e75b6&style=flat" alt="kunaltripathi7" /> </p>
